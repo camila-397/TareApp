@@ -1,0 +1,201 @@
+@import url('../fonts/fonts.css');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: #242424;
+    font-family: 'Poppins';
+}
+
+.app{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-app{
+    width: 95%;
+    padding: 10px;
+    box-shadow: 0 0 30px -20px #242424;
+}
+
+.container-app h1{
+    font-size: 1.3rem;
+    padding: 10px;
+    font-family: 'Alfa Slab One';
+}
+
+.container-app h1 span{
+    color: #a3004c;
+}
+
+.container-app h2{
+    font-size: 30px;
+    text-align: center;
+    color: #a3004c;
+}
+
+form, .filtro{
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    border: #a3004c solid 1px;
+}
+
+.nombre{
+    margin-bottom: 30px;
+}
+
+form #taskName{
+    width: 100%;
+}
+
+form input, select{
+    width: 45%;
+    padding: 8px 4px;
+    outline: none;
+    border-radius: 8px;
+    border: #dbdbdb solid 1px;
+}
+
+form select{
+    margin-left: 20px;
+}
+
+form input:focus, select:focus{
+    border: #a3004c solid 1px;
+}
+
+.btn-agregar, .btn-editar, .btn-cancelar{
+    margin-top: 30px;
+    padding: 8px 15px;
+    font-weight: 700;
+    color: #a3004c;
+    cursor: pointer;
+    background: transparent;
+    border-radius: 10px;
+    border: #a3004c solid 1px;
+    transition: all ease-in .3s;
+}
+
+.btn-agregar:hover, .btn-editar:hover{
+    color: #ffffff;
+    background: #a3004c;
+}
+
+.btn-cancelar{
+    color: #ffffff;
+    background-color: #a3004c;
+}
+
+.filtro select{
+    margin-left: 20px;
+}
+
+
+/******/
+.edit{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(36, 36, 36, 0.7);
+}
+
+.edit form{
+    background-color: #ffffff;
+}
+
+.edit form .nombre{
+    margin-bottom: 10px;
+}
+
+#taskNameEdit{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/******* TAREA *******/
+li{
+    list-style: none;
+}
+
+.tarea{
+    width: 100%;
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    padding: 20px 10px;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+
+.list-group{
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 20px;
+    border: #a3004c solid 1px;
+}
+
+.priority-alta{
+    border-radius: 10px;
+    background-color: rgba(240, 130, 130, 0.719);
+}
+
+.priority-media{
+    border-radius: 10px;
+    background-color: rgba(233, 233, 97, 0.753);
+}
+
+.priority-baja{
+    border-radius: 10px;
+    background-color: rgba(115, 216, 115, 0.767);
+}
+
+.completed{
+    background-color: #919090;
+}
+
+.botones{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-completada{
+    padding: 5px 8px;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    background-color: #238f23;
+}
+
+.btn-eliminar, .btn-edit{
+    font-size: 18px;
+    cursor: pointer;
+    color: #aa0404;
+}
+
+.btn-eliminar:hover{
+    color: #6d0000;
+}
+
+.btn-edit{
+    color: #238f23;
+}
+
+.btn-edit:hover{
+    color: #094e09;
+}

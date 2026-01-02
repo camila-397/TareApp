@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TareApp</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/5cc5aebd94.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="app">
+        <div class="container-app">
+
+            <h1>Tare<span>App</span></h1>
+            <h2>Gestor de Tareas</h2>
+
+            <form id="taskForm">
+                <div class="nombre" >
+                    <label for="taskName" class="form-label">Nombre de la tarea:</label>
+                    <input type="text" class="form-control" id="taskName" placeholder="Nombre de la tarea" required>
+                </div>
+
+                <label for="dueDate" class="form-label">Fecha Limite:</label><br>
+                <input type="date" class="form-control" id="dueDate" required>
+
+                <select class="form-select" id="priority" required>
+                    <option value="" disabled selected>Prioridad</option>
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select><br>
+                <button type="submit" class="btn-agregar">Agregar Tarea</button>
+            </form>
+
+            <div class="filtro">
+                <label for="filterPriority">Filtrar por Prioridad:</label>
+                <select class="form-select" id="filterPriority">
+                    <option value="">Todas</option>
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select>
+            </div>
+
+            <div id="taskList" class="list-group">
+                <!-- Las tareas se agregarán aquí dinámicamente -->
+            </div>
+
+            <div class="edit" id="edit-task">
+
+                <form id="taskFormEdit">
+
+                    <label for="taskNameEdit" class="form-label">Nombre de la tarea:</label>
+                    <input type="text" class="form-control" id="taskNameEdit" placeholder="Nombre de la tarea" required>
+
+                    <label for="dueDateEdit" class="form-label">Fecha Limite:</label><br>
+                    <input type="date" class="form-control" id="dueDateEdit" required>
+    
+                    <select class="form-select" id="priorityEdit" required>
+                        <option value="" disabled selected>Prioridad</option>
+                        <option value="alta">Alta</option>
+                        <option value="media">Media</option>
+                        <option value="baja">Baja</option>
+                    </select><br>
+                    <button type="submit" class="btn-editar">Editar Tarea</button>
+                    <button class="btn-cancelar" >Cancelar</button>
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <script src="./js/app.js"></script>
+    
+</body>
+</html>
